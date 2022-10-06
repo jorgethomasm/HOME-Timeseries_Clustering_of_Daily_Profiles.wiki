@@ -2,9 +2,17 @@ Welcome to the HOME-Timeseries_Clustering_of_Daily_Profiles wiki!
 
 ## Preview of Results 
 
+Questions to answer with the visualisation:
+
+### Which daily heat demand pattern (shape) belongs to which mean daily ambient temperature? 
+
+### When do the 'K' most frequent patterns occur?
+
+### What are the shapes of the 'K' most frequent patterns?
+
 The final visualisation shows three rows of plots:
 
-1. Dendrogram: Clusters of daily patterns; in this case power demand [kW]. Note that each leaf is a date.
+1. Dendrogram: Clusters of daily patterns; in this case heating power demand [kW]. Note that each leaf is a date.
 
 2. The colour-matched empirical distributions of the main exogenous predictor for each cluster, i.e: daily Avg. Ambient Temperature
 
